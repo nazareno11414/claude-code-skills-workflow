@@ -123,3 +123,7 @@ metodologia/               cada práctica, con su porqué
 plantillas/                CLAUDE.md, juez, documentación y nota de trabajo para copiar
 skills.md                  skills usadas y su repo de origen
 ```
+
+## Licencia
+
+[MIT](LICENSE) para el contenido de este repo. Cada skill enlazada en [skills.md](skills.md) mantiene la licencia de su repo de origen.
